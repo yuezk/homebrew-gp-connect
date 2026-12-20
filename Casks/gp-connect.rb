@@ -1,6 +1,6 @@
 cask "gp-connect" do
-  version "3.7.1"
-  sha256 "01f36e49e998d6ce28d0709ae773249e83a21299de60821acaebcaff66ed5ac7"
+  version "3.8.0"
+  sha256 "353639edea882482563c045d1f7cfcec8cf17394d523053e0d0ab62fbb4b14b4"
 
   url "https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v#{version}/GPConnect_#{version}_arm64.dmg"
   name "GP Connect"
